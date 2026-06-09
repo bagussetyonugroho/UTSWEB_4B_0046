@@ -1,0 +1,601 @@
+/* ==========================
+   GLOBAL
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    transition:0.4s;
+}
+
+/* ==========================
+   LOADER
+========================== */
+
+#loader{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    color:white;
+    z-index:99999;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.glass-nav{
+    background:rgba(15,23,42,0.85);
+    backdrop-filter:blur(10px);
+}
+
+.navbar-brand{
+    font-size:1.3rem;
+    font-weight:700;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:10px;
+}
+
+.nav-link:hover{
+    color:#38bdf8 !important;
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero-section{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b,
+        #2563eb
+    );
+    position:relative;
+}
+
+.hero-overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:
+    rgba(0,0,0,0.2);
+}
+
+.hero-image{
+    max-width:100%;
+    animation:floating 4s infinite ease-in-out;
+}
+
+@keyframes floating{
+
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+
+}
+
+.text-gradient{
+    background:
+    linear-gradient(
+        90deg,
+        #38bdf8,
+        #60a5fa
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+/* ==========================
+   ABOUT
+========================== */
+
+#about img{
+    border-radius:20px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* ==========================
+   SERVICES
+========================== */
+
+#services i{
+    font-size:50px;
+}
+
+/* ==========================
+   STATS
+========================== */
+
+#stats{
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+}
+
+#stats h1{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+/* ==========================
+   TEAM
+========================== */
+
+#team img{
+    height:280px;
+    object-fit:cover;
+}
+
+/* ==========================
+   PORTFOLIO
+========================== */
+
+#portfolio img{
+    height:250px;
+    object-fit:cover;
+}
+
+#search{
+    max-width:500px;
+    margin:auto;
+}
+
+/* ==========================
+   CLIENTS
+========================== */
+
+#clients img{
+    max-height:80px;
+    transition:0.4s;
+    filter:grayscale(100%);
+}
+
+#clients img:hover{
+    filter:none;
+    transform:scale(1.1);
+}
+
+/* ==========================
+   VIDEO
+========================== */
+
+#video iframe{
+    border-radius:20px;
+}
+
+/* ==========================
+   GALLERY
+========================== */
+
+#gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+#gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* ==========================
+   BLOG
+========================== */
+
+#blog img{
+    height:220px;
+    object-fit:cover;
+}
+
+/* ==========================
+   PRICING
+========================== */
+
+.pricing-card{
+    transition:0.4s;
+}
+
+.pricing-card:hover{
+    transform:translateY(-15px);
+}
+
+/* ==========================
+   TESTIMONIAL
+========================== */
+
+#testimonials .card{
+    min-height:220px;
+}
+
+/* ==========================
+   FAQ
+========================== */
+
+.accordion-button{
+    font-weight:600;
+}
+
+/* ==========================
+   CONTACT
+========================== */
+
+.form-control{
+    border-radius:10px;
+}
+
+/* ==========================
+   NEWSLETTER
+========================== */
+
+#newsletter{
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #1e40af
+    );
+}
+
+#newsletter input{
+    height:55px;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+#footer{
+    background:#0f172a !important;
+}
+
+#footer a:hover{
+    color:#38bdf8 !important;
+}
+
+/* ==========================
+   WHATSAPP
+========================== */
+
+#waButton{
+    position:fixed;
+    right:20px;
+    bottom:90px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    z-index:999;
+}
+
+/* ==========================
+   SCROLL TOP
+========================== */
+
+#scrollTopBtn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    display:none;
+    z-index:999;
+}
+
+/* ==========================
+   CLOCK
+========================== */
+
+#clock{
+    min-width:90px;
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+
+.dark-mode{
+    background:#0f172a;
+    color:white;
+}
+
+.dark-mode section{
+    background:#0f172a !important;
+    color:white !important;
+}
+
+.dark-mode .card{
+    background:#1e293b;
+    color:white;
+}
+
+.dark-mode .form-control{
+    background:#334155;
+    color:white;
+    border:none;
+}
+
+.dark-mode .accordion-button{
+    background:#1e293b;
+    color:white;
+}
+
+/* ==========================
+   THEME BLUE
+========================== */
+
+.theme-blue .hero-section{
+    background:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #1d4ed8
+    );
+}
+
+/* ==========================
+   THEME GREEN
+========================== */
+
+.theme-green .hero-section{
+    background:
+    linear-gradient(
+        135deg,
+        #16a34a,
+        #15803d
+    );
+}
+
+/* ==========================
+   THEME RED
+========================== */
+
+.theme-red .hero-section{
+    background:
+    linear-gradient(
+        135deg,
+        #dc2626,
+        #b91c1c
+    );
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .hero-section{
+        text-align:center;
+    }
+
+    .hero-image{
+        margin-top:30px;
+    }
+
+    #clock{
+        display:none;
+    }
+
+    .theme-btn{
+        margin-top:5px;
+    }
+/* ==========================
+   ANIMATION
+========================== */
+
+.fade-up{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ==========================
+   BUTTON EFFECT
+========================== */
+
+.btn{
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* ==========================
+   HERO BUTTON
+========================== */
+
+.hero-section .btn-primary{
+    box-shadow:
+    0 8px 25px
+    rgba(
+        37,
+        99,
+        235,
+        .4
+    );
+}
+
+/* ==========================
+   PORTFOLIO HOVER
+========================== */
+
+.portfolio-item .card{
+    overflow:hidden;
+}
+
+.portfolio-item img{
+    transition:0.4s;
+}
+
+.portfolio-item:hover img{
+    transform:scale(1.08);
+}
+
+/* ==========================
+   BLOG HOVER
+========================== */
+
+#blog .card{
+    overflow:hidden;
+}
+
+#blog img{
+    transition:0.4s;
+}
+
+#blog .card:hover img{
+    transform:scale(1.08);
+}
+
+/* ==========================
+   PRICING POPULAR
+========================== */
+
+.pricing-card{
+    border-radius:20px;
+}
+
+.pricing-card:hover{
+    box-shadow:
+    0 15px 35px
+    rgba(
+        0,
+        0,
+        0,
+        .15
+    );
+}
+
+/* ==========================
+   FOOTER ICON
+========================== */
+
+#footer i{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+#footer i:hover{
+    transform:scale(1.2);
+    color:#38bdf8;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#e5e7eb;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#1d4ed8;
+}
+
+/* ==========================
+   SECTION TITLE
+========================== */
+
+section h2{
+    position:relative;
+    display:inline-block;
+}
+
+section h2::after{
+
+    content:"";
+
+    width:60px;
+
+    height:4px;
+
+    background:#2563eb;
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-10px;
+
+    transform:
+    translateX(-50%);
+
+    border-radius:10px;
+
+}
+}
